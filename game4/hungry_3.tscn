@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://doqgpfq1g42od"]
+
+[ext_resource type="Texture2D" uid="uid://b3wcgsahj7llq" path="res://img/niku_manga.png" id="2_2jpy4"]
+[ext_resource type="PackedScene" uid="uid://br2knikubxegn" path="res://hungry_2.tscn" id="res://hungry_2.tscn"]
+
+[node name="hungry_3" unique_id=1239789849 instance=ExtResource("res://hungry_2.tscn")]
+
+[node name="Sprite2D3" type="Sprite2D" parent="." index="1" unique_id=888916531]
+position = Vector2(120, 0)
+rotation = 0.5235988
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("2_2jpy4")

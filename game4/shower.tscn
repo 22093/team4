@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://owtpjk3hkaxc"]
+
+[ext_resource type="Texture2D" uid="uid://cp5fku3upo4qr" path="res://img/furniture026.png" id="2_i4vov"]
+[ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
+
+[node name="shower" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=712688549]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_i4vov")

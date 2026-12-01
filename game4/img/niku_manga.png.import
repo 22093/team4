@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://gf7upnism62q"
-path="res://.godot/imported/APPLE.png-d3e1056194ad5794ad2e2c56bfee9998.ctex"
+uid="uid://b3wcgsahj7llq"
+path="res://.godot/imported/niku_manga.png-2a11ef8cec090dbb6fc0b76e8110b300.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://img/APPLE.png"
-dest_files=["res://.godot/imported/APPLE.png-d3e1056194ad5794ad2e2c56bfee9998.ctex"]
+source_file="res://img/niku_manga.png"
+dest_files=["res://.godot/imported/niku_manga.png-2a11ef8cec090dbb6fc0b76e8110b300.ctex"]
 
 [params]
 

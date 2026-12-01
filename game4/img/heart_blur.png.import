@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://biys8sefitnrq"
-path="res://.godot/imported/HANAKO.png-b6e869c0f0712b0eb8e94476ef229d42.ctex"
+uid="uid://d3o1hym167yal"
+path="res://.godot/imported/heart_blur.png-c79778db665675dc40e3c2702fadfc59.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://img/HANAKO.png"
-dest_files=["res://.godot/imported/HANAKO.png-b6e869c0f0712b0eb8e94476ef229d42.ctex"]
+source_file="res://img/heart_blur.png"
+dest_files=["res://.godot/imported/heart_blur.png-c79778db665675dc40e3c2702fadfc59.ctex"]
 
 [params]
 

@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://beh5hlpg5pd7m"]
+
+[ext_resource type="Texture2D" uid="uid://d3o1hym167yal" path="res://img/heart_blur.png" id="2_midow"]
+[ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
+
+[node name="Likeability_1" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=712688549]
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_midow")

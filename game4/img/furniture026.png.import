@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://h5cwtyhfqt34"
-path="res://.godot/imported/ORANGE.png-0cd5c855667a950ecc94c2b1008201b7.ctex"
+uid="uid://cp5fku3upo4qr"
+path="res://.godot/imported/furniture026.png-5f694265c0637d13ed4127328e3de686.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://img/ORANGE.png"
-dest_files=["res://.godot/imported/ORANGE.png-0cd5c855667a950ecc94c2b1008201b7.ctex"]
+source_file="res://img/furniture026.png"
+dest_files=["res://.godot/imported/furniture026.png-5f694265c0637d13ed4127328e3de686.ctex"]
 
 [params]
 
