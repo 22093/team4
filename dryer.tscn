@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b6qgfmx4oyixb"]
+
+[ext_resource type="Texture2D" uid="uid://dserre617fdwi" path="res://img/Dryer.png" id="2_xnbnm"]
+[ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
+
+[node name="Dryer" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=712688549]
+texture = ExtResource("2_xnbnm")
