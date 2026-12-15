@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://swr4c5kaffkc" path="res://my_world.gd" id="2_1u75a"]
 [ext_resource type="Texture2D" uid="uid://cc5onw81gau43" path="res://img/背景家.jpg" id="3_x20wr"]
+[ext_resource type="PackedScene" uid="uid://buhwi7qusavbg" path="res://egg.tscn" id="res://egg.tscn"]
 [ext_resource type="PackedScene" uid="uid://c6u7docm2mpcb" path="res://egg_chuwauwa.tscn" id="res://egg_chuwauwa.tscn"]
 [ext_resource type="PackedScene" uid="uid://doqgpfq1g42od" path="res://hungry_3.tscn" id="res://hungry_3.tscn"]
 [ext_resource type="PackedScene" uid="uid://p8mi8tx5lxha" path="res://likeability_3.tscn" id="res://likeability_3.tscn"]
@@ -24,3 +25,6 @@ position = Vector2(1219, 112)
 
 [node name="hungry_3" parent="." index="5" unique_id=1246009868 instance=ExtResource("res://hungry_3.tscn")]
 position = Vector2(1213, 49)
+
+[node name="EGG" parent="." index="6" unique_id=1393357825 instance=ExtResource("res://egg.tscn")]
+position = Vector2(515, 344)
