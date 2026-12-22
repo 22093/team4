@@ -1,11 +1,10 @@
 [gd_scene format=3 uid="uid://buhwi7qusavbg"]
 
-[ext_resource type="Texture2D" uid="uid://c1togk8pg4qvg" path="res://img/卵のみ.jpg" id="2_60cwx"]
+[ext_resource type="Texture2D" uid="uid://b22ri808h41bl" path="res://img/卵.png" id="2_60cwx"]
 [ext_resource type="PackedScene" uid="uid://bpyevpyu03sxt" path="res://actor.tscn" id="res://actor.tscn"]
 
-[node name="EGG" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
+[node name="Actor" unique_id=1239789849 instance=ExtResource("res://actor.tscn")]
 
 [node name="Sprite2D" parent="." index="0" unique_id=712688549]
-position = Vector2(168.5, 194)
-scale = Vector2(0.3, 0.278)
+scale = Vector2(0.25, 0.25)
 texture = ExtResource("2_60cwx")
